@@ -1,8 +1,14 @@
 import api from "./axios";
+import axios from "axios";
 
-// Get Sanctum CSRF cookie before auth requests
+// Sanctum CSRF cookie request
 const getCsrfCookie = async () => {
-  await api.get("/sanctum/csrf-cookie");
+  await axios.get(
+    "https://applyflow-ai-backend.onrender.com/sanctum/csrf-cookie",
+    {
+      withCredentials: true,
+    }
+  );
 };
 
 export const register = async (data) => {
