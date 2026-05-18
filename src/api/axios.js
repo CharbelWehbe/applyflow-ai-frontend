@@ -3,6 +3,7 @@ import axios from "axios";
 const api = axios.create({
   // baseURL: "https://deskbound-overnight-barracuda.ngrok-free.dev/api",
   baseURL: import.meta.env.VITE_API_URL, 
+  withCredentials: true,
   // baseURL:  "http://127.0.0.1:8000/api",            // Local host development
     //  baseURL : import.meta.env.VITE_API_URL,
 
