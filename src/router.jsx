@@ -18,6 +18,10 @@ import ProRoute from "./components/ProRoute";
 import UpgradeRequired from "./pages/UpgradeRequired";
 import ForgotPassword from "./pages/ForgotPassword";
 import ResetPassword from "./pages/ResetPassword";
+import AdminRoute     from "./components/AdminRoute";
+import AdminLayout    from "./pages/admin/AdminLayout";
+import AdminOverview  from "./pages/admin/AdminOverview";
+import AdminUsers     from "./pages/admin/AdminUsers";
 
 export default function Router() {
   return (
@@ -31,6 +35,13 @@ export default function Router() {
       <Route path="/upgrade-required" element={<UpgradeRequired />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
+      <Route
+  path="/admin"
+  element={<AdminRoute><AdminLayout /></AdminRoute>}
+>
+  <Route index        element={<AdminOverview />} />
+  <Route path="users" element={<AdminUsers />} />
+</Route>
 
       <Route
         element={
