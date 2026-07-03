@@ -196,7 +196,7 @@ function ActionButtons({ user, acting, onAction }) {
           <button
             onClick={() => onAction("downgrade", user.id)}
             disabled={acting === user.id + "downgrade"}
-            className="text-xs px-2 py-1 bg-amber-50 text-amber-600 border border-amber-100 rounded-lg hover:bg-amber-100 transition disabled:opacity-50"
+            className="mr-2 text-xs px-2 py-1 bg-amber-50 text-amber-600 border border-amber-100 rounded-lg hover:bg-amber-100 transition disabled:opacity-50"
           >
             Downgrade
           </button>
